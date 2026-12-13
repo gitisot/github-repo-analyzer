@@ -1,5 +1,7 @@
 # GitHub Repository Analyzer
 
+[![CI](https://github.com/gitisot/github-repo-analyzer/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/gitisot/github-repo-analyzer/actions/workflows/ci.yml)
+
 GitHub Repository Analyzer is a static web app for reviewing public GitHub repositories. It retrieves live data directly from the GitHub REST API and runs in the browser with HTML, CSS, and JavaScript. It requires no API key, backend, build step, or third-party dependency.
 
 ## Run locally
