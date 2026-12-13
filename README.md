@@ -35,7 +35,3 @@ node --test
 The tests use Node’s built-in runner and mocked API responses. They cover URL validation, file detection, partial and failed API responses, issue counts, timeout handling, and rate-limit recovery. The privacy test checks the Git identities reported by the local checkout. The tests can run offline.
 
 Set `BROWSER_PATH` to the full path of an installed Chromium-based browser executable and rerun `node --test` to include the mobile layout and browser integration test. It uses a temporary browser profile and a local server with mocked API responses.
-
-## Publish with GitHub Pages
-
-In the repository’s **Settings → Pages**, choose **Deploy from a branch**, then select the branch that contains the application and **/(root)**. The app uses relative asset URLs and includes a `.nojekyll` file so Pages serves it as a static site, including under a project subpath. [GitHub Pages publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
