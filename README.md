@@ -34,6 +34,18 @@ An analysis uses up to three requests. GitHub’s unauthenticated core limit is 
 node --test
 ```
 
-The tests use Node’s built-in runner and mocked API responses. They cover URL validation, file detection, partial and failed API responses, issue counts, timeout handling, and rate-limit recovery. The privacy test checks the Git identities reported by the local checkout. The tests can run offline.
+The tests use Node’s built-in runner and mocked API responses. They cover URL validation, file detection, partial and failed API responses, issue counts, timeout handling, and rate-limit recovery. The privacy test checks commit identities and local Git reflog entries. The tests can run offline.
 
 Set `BROWSER_PATH` to the full path of an installed Chromium-based browser executable and rerun `node --test` to include the mobile layout and browser integration test. It uses a temporary browser profile and a local server with mocked API responses.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidance on reporting issues, running tests, and opening pull requests.
+
+## Security
+
+Follow the [security policy](SECURITY.md) to report vulnerabilities privately through GitHub.
+
+## License
+
+GitHub Repository Analyzer is available under the [MIT License](LICENSE).
